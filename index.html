@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoje Tem Atividade · por Clara Moura</title>
+<meta name="description" content="Uma atividade por dia, do nível dele, em 15 minutos. Sem tela e sem precisar inventar.">
+<meta name="theme-color" content="#ffe27a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hoje Tem Atividade · por Clara Moura">
+<meta property="og:description" content="O que fazer com o seu filho hoje? Já está pronto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%8F%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/capa-hoje-tem-atividade-560.jpg" imagesrcset="img/capa-hoje-tem-atividade-560.jpg 560w, img/capa-hoje-tem-atividade-900.jpg 900w" imagesizes="(max-width:620px) 260px, 440px">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@800;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@800;900&display=swap"></noscript>
+<style>
+:root{
+  --sun:#ffe27a;--sun2:#ffd84d;--ink:#1f2a44;--coral:#ff7a59;--coral2:#ff6640;--teal:#3bb3a6;--blue:#4a7bd0;
+  --cream:#fff8e6;--paper:#fff;--muted:#4b556b;--line:#f0e2b8;
+  --shadow:0 18px 50px rgba(31,42,68,.14);
+  --serif:"Playfair Display",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.58;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.container{width:min(1140px,92%);margin:auto}
+.narrow{width:min(780px,92%);margin:auto}
+.top{background:var(--ink);color:var(--sun);text-align:center;padding:9px 16px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+h1,h2{font-family:var(--serif);font-weight:900;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5.4vw,62px);line-height:1.04;margin:0 0 18px}
+h2{font-size:clamp(28px,3.8vw,44px);line-height:1.1;margin:0 0 16px}
+h3{font-family:var(--serif);font-weight:800}
+.lead{font-size:clamp(18px,1.8vw,21px);color:var(--ink);margin:0 0 22px;max-width:560px;font-weight:600}
+.eyebrow{color:#c2410c;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+section{padding:80px 0;position:relative}
+.center{text-align:center}
+.conf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+/* botões */
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;background:var(--coral);color:var(--ink);padding:18px 28px;border-radius:14px;font-weight:800;font-size:18px;line-height:1.25;text-align:center;box-shadow:0 6px 0 #d9532f,0 16px 30px rgba(255,122,89,.35);transition:background .2s,transform .2s}
+.btn::after{content:"→";font-weight:800}
+.btn:hover{background:var(--coral2);transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.price-line{margin-top:14px;font-size:14px;font-weight:600;color:var(--muted)}
+
+/* 1 e 2 · topo */
+.hero{background:var(--sun);padding:52px 0 76px;overflow:hidden}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"h img" "l img" "buy img";column-gap:56px;align-items:center}
+.hero h1{grid-area:h;align-self:end}
+.hero .lead{grid-area:l}
+.buy{grid-area:buy;align-self:start}
+.cover-wrap{grid-area:img;display:flex;justify-content:center}
+.cover{width:min(440px,100%);padding:10px;background:#fff;border-radius:22px;box-shadow:var(--shadow);transform:rotate(2deg)}
+.cover img{display:block;width:100%;border-radius:14px}
+.product{display:block;margin:0 0 18px;padding:12px 16px;border-radius:14px;background:#fff;font-size:15px;color:var(--muted);width:fit-content;max-width:100%;box-shadow:0 6px 18px rgba(31,42,68,.08)}
+.product strong{color:var(--ink);font-family:var(--serif);font-weight:900;font-size:19px}
+
+/* 3 · para quem é */
+.forwho{background:#fff}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:#fffdf5;font-size:17px}
+.checks li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#fff;font-weight:900;font-size:14px}
+
+/* 4 · problema */
+.problem{background:var(--cream)}
+.problem-box{padding:34px;border-radius:22px;background:#fff;border-top:5px solid var(--coral);box-shadow:0 10px 30px rgba(31,42,68,.06)}
+.problem-box p{font-size:18px;color:var(--muted);margin:0 0 14px}
+.problem-box p.last{margin:0;color:var(--ink);font-weight:800;font-family:var(--serif);font-size:22px;font-style:italic}
+
+/* 5 · virada */
+.turn{background:var(--ink);color:#fff;overflow:hidden}
+.turn h2{color:#fff;position:relative}
+.turn h2 em{font-style:normal;color:var(--sun)}
+.turn p{font-size:19px;color:#dfe5f2;margin:0;position:relative}
+
+/* 6 · como funciona */
+.how{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;counter-reset:s;list-style:none;padding:0}
+.steps li{background:#fffdf5;border:1px solid var(--line);border-radius:20px;padding:24px;color:var(--muted);font-size:16px}
+.steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:18px;margin-bottom:14px}
+.steps li:nth-child(2)::before{background:var(--teal);color:#fff}
+.steps li:nth-child(3)::before{background:var(--coral)}
+.steps li:nth-child(4)::before{background:var(--blue);color:#fff}
+.steps strong{color:var(--ink)}
+
+/* 7 · folhas */
+.sheets{background:var(--cream)}
+.sheets-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.sheets-text p{font-size:18px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gallery img{display:block;width:100%;background:#fff;border-radius:8px;box-shadow:0 12px 30px rgba(31,42,68,.16)}
+.gallery img:nth-child(1){transform:rotate(-2deg)}
+.gallery img:nth-child(2){transform:rotate(1.5deg)}
+.gallery img:nth-child(3){transform:rotate(1deg)}
+.gallery img:nth-child(4){transform:rotate(-1.5deg)}
+
+/* 8 · o que vem dentro */
+.inside{background:#fff}
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fffdf5;border:1px solid var(--line);border-radius:22px;padding:26px}
+.card p{margin:0;color:var(--muted)}
+.card p strong{color:var(--ink)}
+.card.t1{border-top:5px solid var(--teal)}
+.card.t2{border-top:5px solid var(--coral)}
+.card.t3{border-top:5px solid var(--blue)}
+.each{margin-top:22px;background:var(--sun);border-radius:22px;padding:26px 28px}
+.each p{margin:0 0 10px;font-weight:800}
+.each ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+
+/* 9 · oferta */
+.offer{padding:86px 0;background:var(--sun);text-align:center;overflow:hidden}
+.offer .narrow{position:relative}
+.offer h2{font-size:clamp(36px,5.2vw,58px)}
+.offer p{font-size:18px;margin:0 0 14px}
+.bump{display:flex;gap:16px;align-items:center;text-align:left;background:#fff;border-radius:18px;padding:14px 18px 14px 14px;margin:22px auto 30px;max-width:600px;box-shadow:0 8px 24px rgba(31,42,68,.1)}
+.bump img{flex:none;width:96px;height:96px;border-radius:12px}
+.bump p{font-size:16px;margin:0;color:var(--muted)}
+.bump strong{color:var(--ink)}
+
+/* 10 · garantia */
+.guarantee{background:#fff}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.g-box{padding:30px;border:1px solid var(--line);border-radius:22px;background:#fffdf5}
+.g-box.seal{border-top:5px solid var(--teal)}
+.g-box.next{border-top:5px solid var(--coral)}
+.g-box h3{margin:0 0 10px;font-size:22px}
+.g-box p{margin:0;color:var(--muted)}
+.g-box p strong{color:var(--ink)}
+.g-box ol{margin:0;padding-left:20px;color:var(--muted);display:grid;gap:10px}
+
+/* 11 · perguntas */
+.faq{background:var(--cream)}
+.faq-list{display:grid;gap:12px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:#c2410c;font-weight:900;font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin:10px 0 0}
+.final-cta{margin-top:44px;text-align:center;padding:34px 24px;border-radius:24px;background:var(--sun);box-shadow:var(--shadow)}
+
+footer{padding:28px 16px;text-align:center;color:var(--muted);font-size:13px;font-style:italic;background:var(--cream)}
+
+@media(max-width:900px){
+.hero-grid{grid-template-columns:1fr;grid-template-areas:"h" "l" "img" "buy";text-align:center}
+.hero .lead{margin-left:auto;margin-right:auto}
+.cover-wrap{margin:4px 0 26px}
+.cover{width:min(300px,78%)}
+.product{margin-left:auto;margin-right:auto}
+.sheets-grid{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+.tracks{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+section{padding:58px 0}
+.hero{padding:26px 0 56px}
+h1{font-size:31px;margin-bottom:12px}
+.lead{font-size:17px;margin-bottom:14px}
+.cover{width:220px;padding:7px;border-radius:16px}
+.cover img{border-radius:10px}
+.cover-wrap{margin:0 0 18px}
+.product{font-size:14px;padding:10px 14px;margin-bottom:14px}
+.product strong{font-size:17px}
+.btn{width:100%;padding:17px 18px;font-size:17px}
+.steps,.g-grid{grid-template-columns:1fr}
+.gallery{gap:12px}
+.problem-box,.card,.g-box,.each{padding:24px 20px}
+.checks li{font-size:16px}
+.bump{flex-direction:column;text-align:center;padding:18px}
+}
+@media(max-width:360px){
+.top{font-size:11px;letter-spacing:.04em}
+h1{font-size:28px}
+.cover{width:180px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="top">Hoje Tem Atividade · por Clara Moura</div>
+
+<!-- 1 · Chamada + promessa / 2 · Imagem + preço + botão -->
+<header class="hero">
+  <svg class="conf" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <circle cx="70" cy="90" r="9" fill="#ff7a59" opacity=".55"/>
+    <rect x="300" y="40" width="16" height="16" rx="3" fill="#3bb3a6" opacity=".5" transform="rotate(25 308 48)"/>
+    <polygon points="560,610 572,632 548,632" fill="#4a7bd0" opacity=".5"/>
+    <circle cx="640" cy="60" r="7" fill="#fff" opacity=".7"/>
+    <rect x="1120" y="120" width="18" height="18" rx="3" fill="#ff7a59" opacity=".5" transform="rotate(40 1129 129)"/>
+    <circle cx="1150" cy="560" r="10" fill="#3bb3a6" opacity=".55"/>
+    <polygon points="40,520 52,542 28,542" fill="#3bb3a6" opacity=".5"/>
+    <circle cx="210" cy="660" r="8" fill="#4a7bd0" opacity=".5"/>
+    <rect x="980" y="640" width="14" height="14" rx="3" fill="#fff" opacity=".7" transform="rotate(15 987 647)"/>
+    <polygon points="860,40 872,62 848,62" fill="#ff7a59" opacity=".5"/>
+  </svg>
+  <div class="container hero-grid">
+    <h1>O que fazer com o seu filho hoje? Já está pronto.</h1>
+    <p class="lead">Uma atividade por dia, do nível dele, em 15 minutos. Sem tela e sem precisar inventar.</p>
+    <div class="cover-wrap">
+      <div class="cover">
+        <img src="img/capa-hoje-tem-atividade-560.jpg"
+             srcset="img/capa-hoje-tem-atividade-560.jpg 560w, img/capa-hoje-tem-atividade-900.jpg 900w"
+             sizes="(max-width:620px) 260px, 440px"
+             width="560" height="560" fetchpriority="high"
+             alt="Capa do Hoje Tem Atividade, com folhas de traçado, labirinto e letras em leque">
+      </div>
+    </div>
+    <div class="buy">
+      <p class="product"><strong>Hoje Tem Atividade</strong> <span>· 3 trilhas para imprimir, de 3 a 7 anos · por Clara Moura</span></p>
+      <a class="btn js-checkout" href="https://pay.kiwify.com.br/2eTvLtd">Quero as atividades do meu filho</a>
+      <div class="price-line">R$&nbsp;14,90 · acesso logo após a confirmação do pagamento · garantia de 7 dias</div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- 3 · Para quem é -->
+<section class="forwho">
+  <div class="narrow">
+    <h2>É para você que tem um filho de 3 a 7 anos e:</h2>
+    <ul class="checks">
+      <li>ouve "me dá o celular?" mais vezes do que gostaria;</li>
+      <li>quer uma alternativa ao celular, sem precisar preparar nada;</li>
+      <li>vê as férias chegando e já pensa "o que eu vou fazer com ele?";</li>
+      <li>quer um momento junto, todo dia, de 15 minutos.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4 · O problema -->
+<section class="problem">
+  <div class="narrow">
+    <h2>Você até tenta.</h2>
+    <div class="problem-box">
+      <p>Procura atividade na internet, baixa um kit com mil folhas e imprime um monte. Metade é fácil demais, a outra metade é difícil demais. Ele faz duas, cansa, e em três dias o celular volta.</p>
+      <p class="last">Vontade vocês dois têm. O que atrapalha é opção demais e ordem de menos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · A virada -->
+<section class="turn">
+  <svg class="conf" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <circle cx="90" cy="70" r="8" fill="#ffe27a" opacity=".5"/>
+    <rect x="1080" y="60" width="16" height="16" rx="3" fill="#ff7a59" opacity=".5" transform="rotate(30 1088 68)"/>
+    <polygon points="1120,330 1132,352 1108,352" fill="#3bb3a6" opacity=".5"/>
+    <circle cx="160" cy="340" r="7" fill="#4a7bd0" opacity=".6"/>
+  </svg>
+  <div class="narrow center">
+    <h2>Seu filho não precisa de 1.500 atividades. <em>Precisa de uma por dia, do nível dele.</em></h2>
+    <p>Pouco, todo dia, na ordem certa: dá para terminar em 15 minutos, e amanhã tem a próxima.</p>
+  </div>
+</section>
+
+<!-- 6 · Como funciona -->
+<section class="how">
+  <div class="container">
+    <div class="center narrow">
+      <div class="eyebrow">Como funciona: o Plano dos 15 Minutos</div>
+      <h2>4 passos simples. Você não precisa inventar nada.</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Escolha a trilha</strong> pela idade: 3 a 4 anos, 5 anos ou 6 a 7 anos.</li>
+      <li><strong>Imprima a semana no domingo:</strong> são 7 folhas.</li>
+      <li><strong>15 minutos por dia, sempre no mesmo horário:</strong> depois do almoço ou antes do banho.</li>
+      <li><strong>Marque no calendário:</strong> a criança vê o caminho e quer continuar.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7 · Veja as folhas -->
+<section class="sheets">
+  <div class="container sheets-grid">
+    <div class="sheets-text">
+      <h2>A atividade muda todo dia, para não enjoar.</h2>
+      <p>Traçado, cores e formas, letras, números, recorte e colagem, labirinto, ligue os pontos e jogos de achar. Cada folha traz uma dica curta para quem acompanha.</p>
+      <p>Traço preto em fundo branco, em folha A4 comum: feito para a impressora de casa, gastando pouca tinta.</p>
+    </div>
+    <div class="gallery">
+      <img src="img/folha-tracado.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Folha de traçado da Trilha 5 anos: levar cada abelha até a flor pelo tracejado">
+      <img src="img/folha-labirinto.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Folha de labirinto da Trilha 5 anos: ajudar a abelha a chegar até a flor">
+      <img src="img/folha-letras.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Folha de letras da Trilha 5 anos: passar o lápis em cima das letras">
+      <img src="img/folha-recorte.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Folha de recorte e colagem da Trilha 5 anos: pintar, recortar e montar a casinha">
+    </div>
+  </div>
+</section>
+
+<!-- 8 · O que vem dentro -->
+<section class="inside">
+  <div class="container">
+    <div class="tracks">
+      <div class="card t1"><p>✏️ <strong>Trilha 3 a 4 anos</strong> (30 dias): traços grossos, as vogais A, E, I e O, contar até 5, recortar tiras, labirintos pequenos e ligue os pontos de 1 a 8.</p></div>
+      <div class="card t2"><p>✏️ <strong>Trilha 5 anos</strong> (30 dias): vogais grandes e pequenas, números até 10, sequências, recorte e colagem e ligue os pontos até 14.</p></div>
+      <div class="card t3"><p>✏️ <strong>Trilha 6 a 7 anos</strong> (30 dias): sílabas e palavras, números até 25, somas com desenhos, recortes com mais peças e labirintos grandes.</p></div>
+    </div>
+    <div class="each">
+      <p>Em cada trilha:</p>
+      <ul>
+        <li>📅 <strong>Calendário dos 30 dias</strong>, para marcar cada dia feito</li>
+        <li>🏅 <strong>Certificado</strong> para entregar no fim</li>
+        <li>📋 <strong>Como usar:</strong> a lista de materiais e dicas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · Oferta -->
+<section class="offer" id="oferta">
+  <svg class="conf" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <circle cx="110" cy="100" r="10" fill="#ff7a59" opacity=".55"/>
+    <rect x="1060" y="90" width="18" height="18" rx="3" fill="#3bb3a6" opacity=".5" transform="rotate(20 1069 99)"/>
+    <polygon points="1100,500 1112,522 1088,522" fill="#4a7bd0" opacity=".5"/>
+    <circle cx="80" cy="480" r="8" fill="#fff" opacity=".7"/>
+    <rect x="200" y="300" width="12" height="12" rx="3" fill="#4a7bd0" opacity=".45" transform="rotate(35 206 306)"/>
+    <circle cx="1000" cy="300" r="7" fill="#ff7a59" opacity=".5"/>
+  </svg>
+  <div class="narrow">
+    <h2>As 3 trilhas por R$&nbsp;14,90.</h2>
+    <p>Um pagamento só. Imprima quantas vezes quiser, para usar com os irmãos também.</p>
+    <div class="bump">
+      <img src="img/capa-datas-do-ano-320.jpg" width="96" height="96" loading="lazy" decoding="async" alt="Capa do Datas do Ano">
+      <p>No checkout, você pode levar junto o <strong>Datas do Ano</strong>: 12 atividades para as datas especiais (Carnaval, Páscoa, festa junina, Dia das Crianças, Natal e mais), por R$&nbsp;9,90.</p>
+    </div>
+    <a class="btn js-checkout" href="https://pay.kiwify.com.br/2eTvLtd">Quero começar hoje</a>
+  </div>
+</section>
+
+<!-- 10 · Garantia + Comprei, e agora? -->
+<section class="guarantee">
+  <div class="container g-grid">
+    <div class="g-box seal">
+      <p><strong>Garantia de 7 dias.</strong> Se o material não for para você, peça o reembolso em até 7 dias e receba o valor de volta.</p>
+    </div>
+    <div class="g-box next">
+      <h3>Comprei, e agora?</h3>
+      <ol>
+        <li>Você recebe a confirmação da compra no seu e-mail.</li>
+        <li>O acesso às 3 trilhas (e ao Datas do Ano, se você levou) chega por e-mail logo depois.</li>
+        <li>Baixe a trilha da idade do seu filho, imprima a primeira semana e comece hoje.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · Perguntas rápidas + botão final -->
+<section class="faq">
+  <div class="narrow">
+    <div class="faq-list">
+      <details open><summary>Tem atividade de graça na internet. O que isso tem de diferente?</summary><p>Folha solta, sim. Uma sequência de 30 dias, separada por idade e pronta para imprimir, não. Você não precisa procurar nem escolher: a de hoje já está ali.</p></details>
+      <details><summary>Serve para a idade do meu filho?</summary><p>São 3 trilhas: 3 a 4 anos, 5 anos e 6 a 7 anos. Ficou fácil demais? Passe para a de cima. Ficou difícil? Volte uma.</p></details>
+      <details><summary>Não tenho impressora. E agora?</summary><p>Dá para imprimir em qualquer papelaria ou gráfica rápida. São 7 folhas por semana, em preto e branco.</p></details>
+      <details><summary>Meu filho não para quieto. Vai funcionar?</summary><p>São só 15 minutos, e a atividade muda todo dia. Se ele cansar antes, tudo bem: amanhã tem mais.</p></details>
+      <details><summary>Posso usar com mais de um filho?</summary><p>Pode. É para uso da sua família: imprima quantas vezes precisar.</p></details>
+      <details><summary>É um curso?</summary><p>Não. É material pronto para imprimir e usar.</p></details>
+    </div>
+    <div class="final-cta">
+      <a class="btn js-checkout" href="https://pay.kiwify.com.br/2eTvLtd">Quero as atividades do meu filho</a>
+      <div class="price-line">R$&nbsp;14,90 · acesso logo após a confirmação do pagamento · garantia de 7 dias</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>Hoje Tem Atividade · por Clara Moura</footer>
+
+<script>
+// Checkout da Kiwify.
+const CHECKOUT_URL = "https://pay.kiwify.com.br/2eTvLtd";
+// Pixel "Dicas Essenciais". Só carrega no domínio publicado.
+const META_PIXEL_ID = "1650289073531399";
+
+(function(){
+  var host = location.hostname;
+  var local = location.protocol === 'file:' || host === 'localhost' || host === '127.0.0.1' || host === '';
+
+  if (!local && META_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', META_PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+
+  // Repassa as UTMs (e o que mais vier na URL) para o checkout.
+  var url = CHECKOUT_URL.trim();
+  if (location.search) {
+    url += (url.indexOf('?') > -1 ? '&' : '?') + location.search.slice(1);
+  }
+  document.querySelectorAll('.js-checkout').forEach(function(a){
+    a.setAttribute('href', url);
+    a.addEventListener('click', function(ev){
+      if (!window.fbq) return; // sem pixel, o link segue normal
+      ev.preventDefault();
+      try { fbq('track','InitiateCheckout',{value:14.90,currency:'BRL',content_name:'Hoje Tem Atividade'}); } catch(e){}
+      setTimeout(function(){ window.location.href = url; }, 300);
+    });
+  });
+})();
+</script>
+</body>
+</html>
